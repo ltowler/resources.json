@@ -1,0 +1,65 @@
+[
+  {
+    "title": "Automation Resources",
+    "terms": ["automation"],
+    "tags": ["efficiency", "scripts"],
+    "types": [
+      { "type": "Page", "storylineVar": "ShowResultAutomationPage" },
+      { "type": "Video", "storylineVar": "ShowResultAutomationVideo" },
+      { "type": "Document", "storylineVar": "ShowResultAutomationDocument" }
+    ]
+  },
+  {
+    "title": "SAS Mobile Resources",
+    "terms": ["sas mobile"],
+    "tags": ["mobile", "device"],
+    "types": [
+      { "type": "Page", "storylineVar": "ShowResultMobilePage" },
+      { "type": "Video", "storylineVar": "ShowResultMobileVideo" },
+      { "type": "Document", "storylineVar": "ShowResultMobileDocument" },
+      { "type": "Q-Card", "storylineVar": "ShowResultMobileQCard" }
+    ]
+  },
+  {
+    "title": "Risk Profile Resources",
+    "terms": ["risk profile", "risk"],
+    "tags": ["hazard", "assessment"],
+    "types": [
+      { "type": "Q-Card", "storylineVar": "ShowResultRiskQCard" },
+      { "type": "Page", "storylineVar": "ShowResultRiskPage" },
+      { "type": "Document", "storylineVar": "ShowResultRiskDocument" },
+      { "type": "Video", "storylineVar": "ShowResultRiskVideo" }
+    ]
+  },
+  {
+    "title": "Safety Management Resources",
+    "terms": ["safety", "management"],
+    "tags": ["compliance", "incident"],
+    "types": [
+      { "type": "Page", "storylineVar": "ShowResultSafetyPage" },
+      { "type": "Video", "storylineVar": "ShowResultSafetyVideo" },
+      { "type": "Document", "storylineVar": "ShowResultSafetyDocument" }
+    ]
+  },
+  {
+    "title": "OA/OPSS Resources",
+    "terms": ["oa/opss", "oa opss", "operations approval", "operations specifications", "oa", "opss", "webopss"],
+    "tags": ["compliance", "certification"],
+    "types": [
+      { "type": "Page", "storylineVar": "ShowResultOAPage" },
+      { "type": "Document", "storylineVar": "ShowResultOADocument" },
+      { "type": "Q-Card", "storylineVar": "ShowResultOAQCard" }
+    ]
+  },
+  {
+    "title": "Document Storage Resources",
+    "terms": ["document storage", "doc storage"],
+    "tags": ["files", "data storage"],
+    "types": [
+      { "type": "Page", "storylineVar": "ShowResultDocPage" },
+      { "type": "Video", "storylineVar": "ShowResultDocVideo" },
+      { "type": "Document", "storylineVar": "ShowResultDocDocument" },
+      { "type": "Q-Card", "storylineVar": "ShowResultDocQCard" }
+    ]
+  }
+]
